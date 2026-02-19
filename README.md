@@ -2,7 +2,6 @@
 
 Dieses Repository enthält ein kleines Python-Projekt zur Ingestion und Preprocessing von "Kleinen Anfragen" des Deutschen Bundestages mit optionaler LLM-gestützter Frage-Extraktion.
 
-Wichtig: Dieses Repository wurde bereinigt, so dass keine API-Keys oder sensible Daten mehr hartkodiert im Quellcode vorhanden sind. Bitte entferne alte sensible Dateien aus der Git-Historie, siehe Abschnitt "Sicherheit".
 
 ## Inhalt / Struktur
 
@@ -48,19 +47,7 @@ python 01_Ingestion\ingest.py
 python 02_Preprocessing\preprocessing.py
 ```
 
-Hinweis: Beide Skripte lesen API-Keys und Pfade aus Umgebungsvariablen. Das verhindert hartkodierte Secrets im Code.
 
-## Sicherheit / Public Release
-
-- Entferne unbedingt sensible Dateien und Secrets aus der Git-Historie, falls diese bereits committet wurden. Beispiel: `git filter-repo` oder `git filter-branch`. Eine einfache Anleitung:
-
-  - Lokales Backup erstellen
-  - `git filter-repo --path path/to/secret --invert-paths` o.ä. verwenden
-  - Force-push in ein neues Repo
-
-- `.gitignore` enthält bereits Einträge für Datenbanken und `.env`.
-
-- Dokumentiere in den Releases oder im README, welche Daten (öffentliche Bundestagsdokumente) verwendet werden und welche Auswertungen erfolgen. Behalte Ethik- und Legal-Hinweise aus `Umsetzungskonzept.md`.
 
 ## Beiträge
 
